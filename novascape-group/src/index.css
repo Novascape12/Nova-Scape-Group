@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-heading: "Montserrat", sans-serif;
+  --font-body: "Open Sans", sans-serif;
+  
+  --color-navy: #0B1F3B;
+  --color-gold: #C9A24A;
+  --color-gold-light: #D4B671;
+  --color-gold-dark: #A68339;
+}
+
+@variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  body {
+    @apply font-body bg-white text-navy dark:bg-slate-950 dark:text-white transition-colors duration-300;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading;
+  }
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #C9A24A 0%, #A68339 100%);
+}
+
+.navy-gradient {
+  background: linear-gradient(135deg, #0B1F3B 0%, #1a3a63 100%);
+}

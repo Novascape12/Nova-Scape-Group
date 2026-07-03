@@ -1,0 +1,6 @@
+{
+  "name": "Nova Scape",
+  "description": "Premium multi-industry consulting firm specializing in Architecture, Real Estate, Vastu, Astrology, Finance, Tech, and Wellness advisory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
